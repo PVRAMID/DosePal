@@ -1,0 +1,171 @@
+[
+  {
+    "id": "adrenaline-1mg-1ml",
+    "name": "Adrenaline",
+    "commonName": "Epinephrine",
+    "neatDose": {
+      "amount": 1,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Emergency"
+  },
+  {
+    "id": "morphine-10mg-1ml",
+    "name": "Morphine",
+    "neatDose": {
+      "amount": 10,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Analgesic"
+  },
+  {
+    "id": "fentanyl-50mcg-1ml",
+    "name": "Fentanyl",
+    "neatDose": {
+      "amount": 50,
+      "unit": "mcg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Analgesic"
+  },
+  {
+    "id": "midazolam-5mg-1ml",
+    "name": "Midazolam",
+    "neatDose": {
+      "amount": 5,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Sedative"
+  },
+  {
+    "id": "atropine-600mcg-1ml",
+    "name": "Atropine",
+    "neatDose": {
+      "amount": 600,
+      "unit": "mcg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Anticholinergic"
+  },
+  {
+    "id": "propofol-10mg-1ml",
+    "name": "Propofol",
+    "neatDose": {
+      "amount": 10,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Anaesthetic"
+  },
+  {
+    "id": "ketamine-50mg-1ml",
+    "name": "Ketamine",
+    "neatDose": {
+      "amount": 50,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Anaesthetic"
+  },
+  {
+    "id": "suxamethonium-50mg-1ml",
+    "name": "Suxamethonium",
+    "commonName": "Succinylcholine",
+    "neatDose": {
+      "amount": 50,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Muscle Relaxant"
+  },
+  {
+    "id": "rocuronium-10mg-1ml",
+    "name": "Rocuronium",
+    "neatDose": {
+      "amount": 10,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Muscle Relaxant"
+  },
+  {
+    "id": "furosemide-10mg-1ml",
+    "name": "Furosemide",
+    "commonName": "Lasix",
+    "neatDose": {
+      "amount": 10,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Diuretic"
+  },
+  {
+    "id": "metoclopramide-5mg-1ml",
+    "name": "Metoclopramide",
+    "neatDose": {
+      "amount": 5,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Antiemetic"
+  },
+  {
+    "id": "ondansetron-2mg-1ml",
+    "name": "Ondansetron",
+    "neatDose": {
+      "amount": 2,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Antiemetic"
+  },
+  {
+    "id": "dexamethasone-4mg-1ml",
+    "name": "Dexamethasone",
+    "neatDose": {
+      "amount": 4,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Steroid"
+  },
+  {
+    "id": "hydrocortisone-100mg-2ml",
+    "name": "Hydrocortisone",
+    "neatDose": {
+      "amount": 100,
+      "unit": "mg",
+      "volume": 2,
+      "volumeUnit": "ml"
+    },
+    "category": "Steroid"
+  },
+  {
+    "id": "paracetamol-10mg-1ml",
+    "name": "Paracetamol",
+    "commonName": "Acetaminophen",
+    "neatDose": {
+      "amount": 10,
+      "unit": "mg",
+      "volume": 1,
+      "volumeUnit": "ml"
+    },
+    "category": "Analgesic"
+  }
+]
